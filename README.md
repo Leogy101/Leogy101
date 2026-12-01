@@ -4,6 +4,8 @@
 
 My background is in video production. I’m transitioning into AI engineering by building and releasing practical tools for inspecting agent behavior, evaluating model capabilities, and retrieving evidence with clear provenance.
 
+I’m also building **Sagekeel CORE**, an AI performance engine under active development. The standalone tools below explore capabilities that inform that work; they can be used on their own and are not releases of CORE.
+
 ## Selected projects
 
 Four complementary tools, each independently installable and usable.
